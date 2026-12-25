@@ -9,13 +9,13 @@ I hold an M.A. in Labor Studies and Employment Relations from Rutgers University
 The field shapes how I think about organizations and the labor force as AI takes
 on more of the work.
 
-Before AsymmetrIQ Labs I worked in payroll and people operations in the digital
-asset industry. Payroll, tax, and equity records share one discipline: correct,
-on time, and accurate as of a specific date. That work left me convinced that a
-system nobody can inspect, constrain, or explain isn't a finished system, however
-well it behaves on a good day. It's the idea behind the governance-layer
-architecture the lab builds around, the same separation of authority well-run
-organizations rely on.
+Before AsymmetrIQ Labs I worked in payroll, compliance, SOX controls, and people
+operations in the digital asset industry. Payroll, tax, and equity records share
+one discipline: correct, on time, and accurate as of a specific date. That work
+left me convinced that a system nobody can inspect, constrain, or explain isn't a
+finished system, however well it behaves on a good day. It's the idea behind the
+governance-layer architecture the lab builds around, the same separation of
+authority well-run organizations rely on.
 
 I also contribute to [Automaton](https://github.com/Conway-Research/automaton), the
 open-source autonomous-agent project from Conway Research. My merged work there has
